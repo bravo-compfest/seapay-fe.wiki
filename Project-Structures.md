@@ -1,4 +1,4 @@
 - `components`
-- `services`
+- `services` : handles http communication with backend apis for the application, each service encapsulates the api calls for a content type and (ex: Users) exposes methods for performing various operations (ex: CRUD operations). 
 - `helpers`
 - `assets`
